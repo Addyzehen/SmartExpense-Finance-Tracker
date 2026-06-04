@@ -1,0 +1,14 @@
+# SmartExpense - Requirements
+# All standard library — no external packages required!
+# Python 3.8+ recommended
+
+# Standard Library (built-in, no install needed):
+# - sqlite3
+# - csv
+# - datetime
+# - os
+# - json
+
+# Optional: for future OpenAI/Gemini AI integration
+# openai>=1.0.0
+# google-generativeai>=0.3.0
